@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><script type="module">
+import * as T from 'three'
+import {makeWizard,lights} from '../src/wizard.js'
+const r=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true})
+const scene=new T.Scene(), camera=new T.PerspectiveCamera(26,1,.04,20)
+lights(scene)
+const sizes={harry:[1.65,1.19],minerva:[1.57,1.54],dumbledore:[1.665,1.22],hagrid:[1.65,1.32],hermione:[1.66,1.05],voldemort:[1.69,1.14],arthur:[1.67,1.13],umbridge:[1.65,1.2],bellatrix:[1.66,1.17],
+  lucius:[1.68,1.1],luna:[1.68,1.09],ron:[1.68,1.1],lupin:[1.68,1.1],sirius:[1.67,1.14],moody:[1.67,1.2],molly:[1.67,1.18],trelawney:[1.675,1.13]}
+window.draw=async name=>{
+  const w=await makeWizard(name)
+  scene.add(w.root)
+  const [y,z]=sizes[name]||[1.67,1.12]
+  function paint(height,depth,angle,size){
+    camera.position.set(0,height,depth)
+    w.root.rotation.y=angle
+    r.setSize(size,size)
+    r.render(scene,camera)
+    return r.domElement.toDataURL('image/webp',.94).split(',')[1]
+  }
+  const images=[paint(y,z,name==='george'?-.04:.44,384),paint(.95,4.7,.3,396)]
+  for(const [speed,low] of [[4.15,false],[6.6,false],[0,true]]){
+    for(let i=0;i<60;i++)w.pose(i/60,1/60,{speed,low,yaw:0,pitch:0,y:0})
+    images.push(paint(.95,4.7,1,396))
+  }
+  w.root.removeFromParent()
+  return images
+}
+</script>

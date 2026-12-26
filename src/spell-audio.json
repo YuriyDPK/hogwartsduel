@@ -1,0 +1,137 @@
+[
+  {
+    "key": "disarm",
+    "start": 0.16,
+    "duration": 0.768312
+  },
+  {
+    "key": "stun",
+    "start": 1.088313,
+    "duration": 0.737812
+  },
+  {
+    "key": "shield",
+    "start": 1.986125,
+    "duration": 1.282896
+  },
+  {
+    "key": "fire",
+    "start": 3.429021,
+    "duration": 1.143625
+  },
+  {
+    "key": "push",
+    "start": 4.732646,
+    "duration": 0.701083
+  },
+  {
+    "key": "heal",
+    "start": 5.593729,
+    "duration": 0.858104
+  },
+  {
+    "key": "cut",
+    "start": 6.611833,
+    "duration": 0.660333
+  },
+  {
+    "key": "slow",
+    "start": 7.432167,
+    "duration": 0.926167
+  },
+  {
+    "key": "bind",
+    "start": 8.518333,
+    "duration": 0.649062
+  },
+  {
+    "key": "blast",
+    "start": 9.327396,
+    "duration": 1.411333
+  },
+  {
+    "key": "shatter",
+    "start": 10.898729,
+    "duration": 1.025604
+  },
+  {
+    "key": "release",
+    "start": 12.084333,
+    "duration": 0.876083
+  },
+  {
+    "key": "pull",
+    "start": 13.120417,
+    "duration": 0.757104
+  },
+  {
+    "key": "lift",
+    "start": 14.037521,
+    "duration": 0.857292
+  },
+  {
+    "key": "bomb",
+    "start": 15.054813,
+    "duration": 1.400625
+  },
+  {
+    "key": "water",
+    "start": 16.615437,
+    "duration": 1.005
+  },
+  {
+    "key": "light",
+    "start": 17.780438,
+    "duration": 0.802771
+  },
+  {
+    "key": "dark",
+    "start": 18.743208,
+    "duration": 0.615542
+  },
+  {
+    "key": "ice",
+    "start": 19.51875,
+    "duration": 1.448771
+  },
+  {
+    "key": "stone",
+    "start": 21.127521,
+    "duration": 0.774771
+  },
+  {
+    "key": "vanish",
+    "start": 22.062292,
+    "duration": 0.684771
+  },
+  {
+    "key": "speed",
+    "start": 22.907062,
+    "duration": 0.811438
+  },
+  {
+    "key": "smoke",
+    "start": 23.8785,
+    "duration": 1.373917
+  },
+  {
+    "key": "awaken",
+    "start": 25.412417,
+    "duration": 0.693562
+  },
+  {
+    "key": "ward",
+    "start": 26.265979,
+    "duration": 1.619854
+  },
+  {
+    "key": "snare",
+    "start": 28.045833,
+    "duration": 0.902146
+  },
+  {
+    "key": "rend",
+    "start": 29.107979,
+    "duration": 0.758479
+  }
+]
